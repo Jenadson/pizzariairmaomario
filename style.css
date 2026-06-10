@@ -574,6 +574,21 @@ img, svg { max-width: 100%; display: block; }
     font-size: 0.82rem;
     color: #9c968a;
 }
+.footer-dev {
+    text-align: center;
+    font-size: 0.82rem;
+    color: #9c968a;
+    margin-top: 0.3rem;
+}
+.footer-dev a {
+    color: var(--amarelo-queijo);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+.footer-dev a:hover {
+    color: #fff;
+}
 
 /* -------------------------------------------------------------
    Carrinho flutuante + Drawer
