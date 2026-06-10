@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pizzaria Irmãos Mario — Pizza italiana com sabor de família. Confira nosso cardápio, monte seu pedido e peça pelo WhatsApp.">
+    <title>Pizzaria Irmãos Mario | Pizza italiana com sabor de família</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/IrmaosMario09.png">
+
+    <!-- Google Fonts: Fraunces (títulos), Libre Baskerville (acentos), Montserrat (textos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Libre+Baskerville:ital@1&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <img src="img/IrmaosMario09.png" alt="Selo Pizzaria Irmãos Mario" class="logo-icon">
+                <span class="logo-text">Pizzaria <strong>Irmãos Mario</strong></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <a href="https://wa.me/351911087571?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-sm">
+                <svg class="icon-whatsapp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.01 14.069.99 11.519.99c-5.438 0-9.863 4.373-9.867 9.803-.001 1.97.518 3.89 1.5 5.587l-.995 3.637 3.737-.965-.246-.145zm11.367-7.406c-.33-.164-1.951-.955-2.252-1.064-.301-.109-.52-.164-.738.164-.219.327-.847 1.064-1.038 1.282-.19.219-.382.245-.712.082-.33-.164-1.391-.51-2.648-1.626-.979-.868-1.64-1.94-1.832-2.267-.19-.327-.02-.504.145-.668.148-.148.33-.382.495-.573.165-.19.22-.327.33-.545.109-.219.055-.409-.028-.573-.082-.164-.738-1.772-1.011-2.426-.265-.64-.53-.553-.738-.564-.19-.01-.41-.01-.629-.01-.219 0-.573.082-.875.409-.301.327-1.148 1.118-1.148 2.726 0 1.609 1.176 3.163 1.34 3.382.164.218 2.3 3.487 5.572 4.894.778.334 1.387.534 1.859.683.781.246 1.493.211 2.054.128.625-.093 1.951-.79 2.224-1.554.273-.763.273-1.418.19-1.554-.082-.136-.301-.218-.63-.382z"/>
+                </svg>
+                <span>WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🔥 Forno a lenha &middot; Receita da família</span>
+                <h1 class="hero-title">Pizza italiana<br><em>com sabor de família.</em></h1>
+                <p class="hero-subtitle">Massa de fermentação natural, molho de tomate artesanal e ingredientes selecionados, assados no forno a lenha. Feita com tempo, assada com paixão.</p>
+                <div class="hero-actions">
+                    <a href="#cardapio" class="btn btn-primary btn-lg">Ver Cardápio</a>
+                    <a href="https://wa.me/351911087571?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="btn-whatsapp btn-lg">
+                        <svg class="icon-whatsapp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.01 14.069.99 11.519.99c-5.438 0-9.863 4.373-9.867 9.803-.001 1.97.518 3.89 1.5 5.587l-.995 3.637 3.737-.965-.246-.145zm11.367-7.406c-.33-.164-1.951-.955-2.252-1.064-.301-.109-.52-.164-.738.164-.219.327-.847 1.064-1.038 1.282-.19.219-.382.245-.712.082-.33-.164-1.391-.51-2.648-1.626-.979-.868-1.64-1.94-1.832-2.267-.19-.327-.02-.504.145-.668.148-.148.33-.382.495-.573.165-.19.22-.327.33-.545.109-.219.055-.409-.028-.573-.082-.164-.738-1.772-1.011-2.426-.265-.64-.53-.553-.738-.564-.19-.01-.41-.01-.629-.01-.219 0-.573.082-.875.409-.301.327-1.148 1.118-1.148 2.726 0 1.609 1.176 3.163 1.34 3.382.164.218 2.3 3.487 5.572 4.894.778.334 1.387.534 1.859.683.781.246 1.493.211 2.054.128.625-.093 1.951-.79 2.224-1.554.273-.763.273-1.418.19-1.554-.082-.136-.301-.218-.63-.382z"/>
+                        </svg>
+                        <span>Pedir no WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <img src="img/IrmaosMario02.png" alt="" class="hero-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores / Diferenciais -->
+    <section class="values" id="sobre">
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-item">
+                    <span class="value-emoji">❤️</span>
+                    <h3 class="value-name">Família</h3>
+                    <p>Uma receita passada de geração em geração, preparada com o carinho de quem cozinha para os seus.</p>
+                </div>
+                <div class="value-item">
+                    <span class="value-emoji">🌿</span>
+                    <h3 class="value-name">Sabor</h3>
+                    <p>Ingredientes frescos e selecionados, massa de fermentação lenta e o sabor inconfundível do forno a lenha.</p>
+                </div>
+                <div class="value-item">
+                    <span class="value-emoji">🛡️</span>
+                    <h3 class="value-name">Confiança</h3>
+                    <p>Qualidade do primeiro ao último pedaço. Atendimento próximo e entrega cuidadosa, do forno à sua mesa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section class="menu" id="cardapio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nosso Cardápio</span>
+                <h2 class="section-title">Escolha suas pizzas favoritas</h2>
+                <p class="section-subtitle">Toque em <strong>“Adicionar”</strong> nas pizzas que deseja. Monte seu pedido e finalize direto no WhatsApp. Tamanho grande &middot; 8 fatias.</p>
+            </div>
+
+            <!-- Filtros de categoria -->
+            <div class="menu-filters" id="menuFilters">
+                <button class="filter-btn is-active" data-filter="todas">Todas</button>
+                <button class="filter-btn" data-filter="tradicionais">Tradicionais</button>
+                <button class="filter-btn" data-filter="especiais">Especiais</button>
+                <button class="filter-btn" data-filter="doces">Doces</button>
+            </div>
+
+            <!-- Grid de pizzas (gerado via JS) -->
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+    </section>
+
+    <!-- CTA / Pedido -->
+    <section class="order-cta" id="contato">
+        <div class="container order-cta-container">
+            <span class="section-tag light">Bateu a fome?</span>
+            <h2 class="order-cta-title">Monte seu pedido e receba em casa</h2>
+            <p class="order-cta-desc">Selecione as pizzas no cardápio acima e finalize seu pedido pelo WhatsApp. Você confirma os detalhes, endereço e forma de pagamento direto com a nossa equipe.</p>
+            <button class="btn btn-light btn-lg" id="openCartCta">
+                🛒 Ver meu pedido
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <img src="img/IrmaosMario03.png" alt="Selo Pizzaria Irmãos Mario" class="footer-logo">
+                <p class="footer-tagline">Mais que pizza,<br>momentos em família.</p>
+            </div>
+            <div class="footer-info">
+                <h4>Atendimento</h4>
+                <p>Terça a Domingo</p>
+                <p>18h às 23h30</p>
+            </div>
+            <div class="footer-info">
+                <h4>Onde estamos</h4>
+                <p>Rua das Oliveiras, 123</p>
+                <p>Centro &middot; Sua Cidade</p>
+            </div>
+            <div class="footer-info">
+                <h4>Contato</h4>
+                <p><a href="https://wa.me/351911087571" target="_blank" rel="noopener noreferrer">+351 911 087 571</a></p>
+                <p>@irmaosmario</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 Pizzaria Irmãos Mario. Pizza italiana com sabor de família.</p>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do carrinho -->
+    <button class="cart-fab" id="cartFab" aria-label="Abrir meu pedido">
+        🍕
+        <span class="cart-fab-badge" id="cartBadge">0</span>
+    </button>
+
+    <!-- Drawer do carrinho / pedido -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Seu pedido">
+        <div class="cart-header">
+            <h3>🍕 Seu Pedido</h3>
+            <button class="cart-close" id="cartClose" aria-label="Fechar">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <!-- Itens inseridos via JS -->
+            <p class="cart-empty" id="cartEmpty">Seu pedido está vazio.<br>Escolha suas pizzas no cardápio. 😋</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <textarea class="cart-note" id="cartNote" rows="2" placeholder="Observações (ex: sem cebola, ponto da borda...)"></textarea>
+            <button class="btn-whatsapp btn-lg btn-block" id="checkoutBtn" disabled>
+                <svg class="icon-whatsapp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.528 2.01 14.069.99 11.519.99c-5.438 0-9.863 4.373-9.867 9.803-.001 1.97.518 3.89 1.5 5.587l-.995 3.637 3.737-.965-.246-.145zm11.367-7.406c-.33-.164-1.951-.955-2.252-1.064-.301-.109-.52-.164-.738.164-.219.327-.847 1.064-1.038 1.282-.19.219-.382.245-.712.082-.33-.164-1.391-.51-2.648-1.626-.979-.868-1.64-1.94-1.832-2.267-.19-.327-.02-.504.145-.668.148-.148.33-.382.495-.573.165-.19.22-.327.33-.545.109-.219.055-.409-.028-.573-.082-.164-.738-1.772-1.011-2.426-.265-.64-.53-.553-.738-.564-.19-.01-.41-.01-.629-.01-.219 0-.573.082-.875.409-.301.327-1.148 1.118-1.148 2.726 0 1.609 1.176 3.163 1.34 3.382.164.218 2.3 3.487 5.572 4.894.778.334 1.387.534 1.859.683.781.246 1.493.211 2.054.128.625-.093 1.951-.79 2.224-1.554.273-.763.273-1.418.19-1.554-.082-.136-.301-.218-.63-.382z"/>
+                </svg>
+                <span>Finalizar pedido no WhatsApp</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Script -->
+    <script src="script.js?v=2"></script>
+</body>
+</html>
